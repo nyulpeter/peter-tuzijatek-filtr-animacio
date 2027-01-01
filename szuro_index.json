@@ -1,0 +1,26 @@
+{
+  "projekt": "Tűzijáték filtr-animáció",
+  "leiras": "A tűzijáték kréta-por szűrőjének indexe: fájlok, szűrőazonosítók és animációs paraméterek.",
+  "forras_svg": "tuzijatek_a_ton_v6.svg",
+  "szuro_forras_svg": "kreta_por_szuro_v17.svg",
+  "csere_program": "szuro_csere_v6.py",
+  "csere_kimenet": "tuzijatek_a_ton_v6.svg",
+  "szuro": {
+    "v5_id": "kretapor_finem7",
+    "v17_id": "kretapor_finem8",
+    "v5_animaciok": [
+      {"attributeName": "baseFrequency", "dur": "4.5s", "values": "0.62;0.92;0.62"},
+      {"attributeName": "baseFrequency", "dur": "6.2s", "values": "0.40;0.66;0.40"},
+      {"attributeName": "scale", "dur": "3.6s", "values": "2.4;4.6;2.4"}
+    ],
+    "v17_retegek": [
+      {"szin": "voros", "seed": "20261225", "baseFrequency": "0.62", "dur": "4.2s", "values": "0.55;0.85;0.55"},
+      {"szin": "zold", "seed": "20261226", "baseFrequency": "0.48", "dur": "5.1s", "values": "0.42;0.66;0.42"},
+      {"szin": "kek", "seed": "20261227", "baseFrequency": "0.56", "dur": "4.7s", "values": "0.50;0.78;0.50"},
+      {"szin": "sarga", "seed": "20261228", "baseFrequency": "0.52", "dur": "5.8s", "values": "0.46;0.72;0.46"}
+    ],
+    "v17_displacement": {"type": "feDisplacementMap", "scale": "3.2", "dur": "3.6s", "values": "2.2;4.4;2.2"},
+    "v17_blur": {"type": "feGaussianBlur", "stdDeviation": "0.4"}
+  },
+  "megjegyzes": "Az adatok a műhelyben lévő SVG-kből és a szuro_csere_v6.py forrásából származnak. A v17 szűrő azonosítója kretapor_finem8, a v5-é kretapor_finem7; a cserét a szuro_csere_v6.py végzi."
+}
