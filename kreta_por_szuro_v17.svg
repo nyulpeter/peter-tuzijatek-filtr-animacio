@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="1000" height="600">
+<defs>
+<filter id="kretapor_finem8" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="7" seed="20261225" result="zajVor">
+<animate attributeName="baseFrequency" dur="4.2s" values="0.55;0.85;0.55" repeatCount="indefinite"/>
+</feTurbulence>
+<feColorMatrix in="zajVor" type="matrix" values="0 0 0 0 1  0 0 0 0 0.235  0 0 0 0 0.16  0 0 0 1.4 -0.5" result="vorosPor"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.48" numOctaves="7" seed="20261226" result="zajZold">
+<animate attributeName="baseFrequency" dur="5.1s" values="0.42;0.66;0.42" repeatCount="indefinite"/>
+</feTurbulence>
+<feColorMatrix in="zajZold" type="matrix" values="0 0 0 0 0.37  0 0 0 0 0.90  0 0 0 0 0.42  0 0 0 1.35 -0.48" result="zoldPor"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.56" numOctaves="7" seed="20261227" result="zajKek">
+<animate attributeName="baseFrequency" dur="4.7s" values="0.50;0.78;0.50" repeatCount="indefinite"/>
+</feTurbulence>
+<feColorMatrix in="zajKek" type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.66  0 0 0 0 1.0  0 0 0 1.35 -0.48" result="kekPor"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.52" numOctaves="7" seed="20261228" result="zajSarga">
+<animate attributeName="baseFrequency" dur="5.8s" values="0.46;0.72;0.46" repeatCount="indefinite"/>
+</feTurbulence>
+<feColorMatrix in="zajSarga" type="matrix" values="0 0 0 0 1.0  0 0 0 0 0.83  0 0 0 0 0.28  0 0 0 1.28 -0.44" result="sargaPor"/>
+<feComposite in="sargaPor" in2="SourceGraphic" operator="in" result="sargaIn"/>
+<feComposite in="kekPor" in2="SourceGraphic" operator="in" result="kekIn"/>
+<feComposite in="zoldPor" in2="SourceGraphic" operator="in" result="zoldIn"/>
+<feComposite in="vorosPor" in2="SourceGraphic" operator="in" result="vorosIn"/>
+<feMerge result="poros">
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="sargaIn"/>
+<feMergeNode in="kekIn"/>
+<feMergeNode in="zoldIn"/>
+<feMergeNode in="vorosIn"/>
+</feMerge>
+<feDisplacementMap in="poros" in2="zajVor" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="rough">
+<animate attributeName="scale" dur="3.6s" values="2.2;4.4;2.2" repeatCount="indefinite"/>
+</feDisplacementMap>
+<feGaussianBlur in="rough" stdDeviation="0.4" result="soft"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="500" height="300" fill="#0b1020"/>
+<g filter="url(#kretapor_finem8)">
+<ellipse cx="120" cy="110" rx="55" ry="45" fill="#ff3b28"/>
+<ellipse cx="250" cy="145" rx="58" ry="48" fill="#2aa8ff"/>
+<ellipse cx="380" cy="120" rx="55" ry="45" fill="#ffd24a"/>
+<ellipse cx="190" cy="205" rx="50" ry="40" fill="#5ee06a"/>
+<ellipse cx="330" cy="210" rx="50" ry="40" fill="#d059c5"/>
+</g>
+</svg>
